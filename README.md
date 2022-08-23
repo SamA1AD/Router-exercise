@@ -13,7 +13,7 @@ Fork & clone this repository
 
 ## Project Specs
 
-You will be revisiting the Bottega Veneta wallet page you created during week 5. You will create the application following the instructions below:
+You will create the application following the instructions below:
 * Recreate the images using hook based React components styled using the `styled-components` styling library.
 * The main store page displaying all wallets should be displayed when visiting the `/` route.
     * The images for the wallets are contained within the `/images` directory
