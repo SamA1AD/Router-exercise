@@ -6,8 +6,9 @@ For this activity, you will fulfill the following requirements:
 Fork & clone this repository
 
 ## Repo Directions
-- Create a new React application using `Create-React-App`.
-    - `cd` into the new directory and run the commands `npm install react-router`, `npm install react-router-dom`, and `npm install styled-components`.
+- `cd` into the repository folder and run `ls -a`. You should see `assets`, `server`, and `images` directories, as well as this README.md.
+- Create a new React application called `client` using `Create-React-App` by running `npx create-react-app client` or `npm init react-app client`.
+    - `cd` into the new `client` directory and run the command `npm install react-router-dom styled-components`.
     - Run `npm start` to start the React server on port 3000.
 - Open a new terminal tab and `cd` into the `server` directory. Run `npm start` to spin up the server on port 3001. This server will provide data based on the endpoint you send a request to.
 
@@ -17,6 +18,7 @@ You will create the application following the instructions below:
 * Recreate the images using hook based React components styled using the `styled-components` styling library.
 * The main store page displaying all wallets should be displayed when visiting the `/` route.
     * The images for the wallets are contained within the `/images` directory
+    * You may want to move these images into your client app
 * Upon clicking a wallet, the user should be routed to a `/id/{idnumber}` page that will display the detailed specifications of the wallet.
 * On the detailed view route, when the user clicks on one of the smaller images on the right hand side, the main image should switch to reflect the change, and the clicked small image should be highlighted.
 
