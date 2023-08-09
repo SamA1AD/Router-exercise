@@ -25,6 +25,10 @@ You will create the application following the instructions below:
 
 * `GET` `http://localhost:3001/` returns an object with property `wallets` that is an array of wallet objects
 
+> ### HINT
+>
+> You may want to move the `images` directory into your `client` - but where? If your `img` tags don't seem to be able to find their `src` files and you're stumped, take a look at [this article in the React docs](https://create-react-app.dev/docs/using-the-public-folder/)
+
 ### Reference images
 
 ![bottega-home](/assets/bottega-react-home.png)
@@ -32,9 +36,7 @@ You will create the application following the instructions below:
 ![walletgif](/assets/walletgif.gif)
 
 
-> ### HINT
->
-> You may want to move the `images` directory into your `client` - but where? If your `img` tags don't seem to be able to find their `src` files and you're stumped, take a look at [this article in the React docs](https://create-react-app.dev/docs/using-the-public-folder/)
+
 
 ## Stretch Goals
 - Implement the ability to add wallets to a shopping cart
