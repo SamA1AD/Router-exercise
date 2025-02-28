@@ -7,7 +7,7 @@ Fork & clone this repository
 
 ## Repo Directions
 - `cd` into the repository folder and run `ls -a`. You should see `assets`, `server`, and `images` directories, as well as this README.md.
-- Create a new React application called `client` using `Create-React-App` by running `npx create-react-app client` or `npm init react-app client`.
+- Create a new React application called `client` using `npm create vite` by running `npx create-react-app client` or `npm init react-app client`.
     - `cd` into the new `client` directory and run the command `npm install react-router-dom styled-components`.
     - Run `npm start` to start the React server on port 3000.
 - Open a new terminal tab and `cd` into the `server` directory. Run `npm start` to spin up the server on port 3001. This server will provide data based on the endpoint you send a request to.
