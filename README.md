@@ -9,7 +9,7 @@ Fork & clone this repository
 - `cd` into the repository folder and run `ls -a`. You should see `assets`, `server`, and `images` directories, as well as this README.md.
 - Open a new terminal tab within VS Code and `cd` into the `server` directory. Run `npm install` then `npm start` to spin up the server on port __3001__. This server will provide data based on the endpoint you send a request to. This server will be used as your API for the application you are going to build. 
 - The __images__ in the assets folder are there as as a reference for creating your application. They are used in the ReadME as well. 
-- The __images__ in the images directory are a part of your API. The image directory needs to be moved to `server/public` folder allowing them to be accessible publically. Skipping this step, and then using **live share**, will cause the images not to appear. 
+- The __images__ in the images directory are a part of your API. The image directory needs to be moved to `/public` folder allowing them to be accessible publically. Skipping this step, and then using **live share**, will cause the images not to appear. 
 
 
 ## Spin up your API Server
